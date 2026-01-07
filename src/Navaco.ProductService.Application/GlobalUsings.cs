@@ -1,0 +1,10 @@
+global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Threading.Tasks;
+global using MediatR;
+global using FluentValidation;
+global using Navaco.ProductService.Domain.Entities;
+global using Navaco.ProductService.Domain.ValueObjects;
+global using Navaco.ProductService.Domain.Interfaces;
+global using Navaco.ProductService.Domain.Exceptions;

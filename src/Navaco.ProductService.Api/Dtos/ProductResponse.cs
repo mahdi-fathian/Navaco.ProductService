@@ -1,0 +1,3 @@
+namespace Navaco.ProductService.Api.DTOs;
+
+public record ProductResponse(Guid Id, string Name, string Description, decimal Price, DateTime CreatedAt);

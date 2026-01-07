@@ -1,0 +1,6 @@
+@Navaco.ProductService.Api_HostAddress = http://localhost:5206
+
+GET {{Navaco.ProductService.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
